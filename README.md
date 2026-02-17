@@ -1,0 +1,2 @@
+# amata
+#self_love
